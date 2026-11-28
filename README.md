@@ -4,7 +4,7 @@
 
 - **Name:** Anjali Rawat
 - **Admission No.:** 23JE0110
-- **Live Public URL:** TODO — add the Vercel frontend URL
+- **Live Public URL:** [frontend](https://pep-po-frontend.onrender.com)
 - **Backend Public URL:** [the Render API URL](https://pep-po-backend.onrender.com)
 - **Demo Video Link:** [the demo video URL](https://drive.google.com/file/d/1m9q_vpLtuaq-a2sYtZXFKhG2bZXHu9pM/view?usp=drivesdk)
 - **AI Session Transcript:** [Read the transcript](./ai-session/transcript.md)
